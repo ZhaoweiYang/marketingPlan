@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="description" content="TrafficTalking 市场部规划 · 2026 战略蓝图" />
+  <title>市场部规划 · TrafficTalking</title>
+
+  <!-- Fonts: Orbitron / Rajdhani for the techy latin & numerals, Noto Sans SC for Chinese -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Rajdhani:wght@500;600;700&family=Noto+Sans+SC:wght@300;400;500;700;900&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <!-- Animated tech background -->
+  <canvas id="bg-canvas" aria-hidden="true"></canvas>
+  <div class="grid-overlay" aria-hidden="true"></div>
+  <div class="vignette" aria-hidden="true"></div>
+  <div class="scanline" aria-hidden="true"></div>
+
+  <!-- Top progress bar -->
+  <div class="progress-track" aria-hidden="true">
+    <div class="progress-fill" id="progress-fill"></div>
+  </div>
+
+  <!-- Brand mark -->
+  <div class="brandmark" aria-hidden="true">
+    <span class="brand-dot"></span> TRAFFIC<span class="brand-accent">TALKING</span>
+  </div>
+
+  <!-- Slide counter -->
+  <div class="counter" aria-hidden="true">
+    <span id="counter-current">01</span><span class="counter-sep">/</span><span id="counter-total">05</span>
+  </div>
+
+  <!-- ====================== SLIDES ====================== -->
+  <main class="deck" id="deck">
+
+    <!-- Slide 1 — Cover -->
+    <section class="slide is-active" data-slide="1">
+      <div class="slide-inner cover">
+        <p class="eyebrow reveal" data-delay="1">TRAFFICTALKING · MARKETING DEPARTMENT</p>
+        <h1 class="cover-title reveal" data-delay="2">市场部规划</h1>
+        <div class="title-rule reveal" data-delay="3"></div>
+        <p class="cover-sub reveal" data-delay="4">2026 战略蓝图 <span class="sep">·</span> Strategic Blueprint</p>
+        <div class="cover-meta reveal" data-delay="5">
+          <span class="chip">VISION</span>
+          <span class="chip">GOALS</span>
+          <span class="chip">METHOD</span>
+          <span class="chip">MASTERPIECE</span>
+        </div>
+      </div>
+      <div class="hint reveal" data-delay="6">按 <kbd>→</kbd> 或 <kbd>空格</kbd> 开始</div>
+    </section>
+
+    <!-- Slide 2 — Vision -->
+    <section class="slide" data-slide="2">
+      <div class="slide-inner">
+        <p class="section-label reveal" data-delay="1"><span class="label-num">01</span> 愿景 · VISION</p>
+        <h2 class="lead reveal" data-delay="2">把 TrafficTalking</h2>
+        <div class="transform reveal" data-delay="3">
+          <div class="t-node t-from">
+            <span class="t-tag">FROM</span>
+            <span class="t-text">获客工具</span>
+          </div>
+          <div class="t-arrow">
+            <svg viewBox="0 0 120 24" preserveAspectRatio="none"><path d="M0 12 H100" /><path d="M92 5 L108 12 L92 19" /></svg>
+          </div>
+          <div class="t-node t-to">
+            <span class="t-tag">TO</span>
+            <span class="t-text">持续盈利的<br/>品牌 &amp; 产品</span>
+          </div>
+        </div>
+        <p class="vision-caption reveal" data-delay="4">不止于流量入口 —— 让它本身成为可持续创造利润的资产。</p>
+      </div>
+    </section>
+
+    <!-- Slide 3 — Goals 3 + 40 -->
+    <section class="slide" data-slide="3">
+      <div class="slide-inner">
+        <p class="section-label reveal" data-delay="1"><span class="label-num">02</span> 目标 · GOALS</p>
+        <div class="bignum reveal" data-delay="2">
+          <span class="bignum-3">3</span>
+          <span class="bignum-plus">+</span>
+          <span class="bignum-40">40</span>
+        </div>
+        <div class="goal-cards">
+          <div class="goal-card reveal" data-delay="3">
+            <div class="goal-card-num">3<span class="unit">场 / 年</span></div>
+            <div class="goal-card-title">线下活动</div>
+            <p class="goal-card-desc">每年至少 <b>3 场</b>，单场 <b class="hl">30%+ 利润</b>的线下活动。</p>
+          </div>
+          <div class="goal-card reveal" data-delay="4">
+            <div class="goal-card-num">40<span class="unit">次 / 年</span></div>
+            <div class="goal-card-title">线上快闪</div>
+            <p class="goal-card-desc">每年至少 <b>40 次</b><b class="hl">盈利</b>的线上快闪活动。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Slide 4 — Methodology loop -->
+    <section class="slide" data-slide="4">
+      <div class="slide-inner">
+        <p class="section-label reveal" data-delay="1"><span class="label-num">03</span> 方法论 · METHODOLOGY</p>
+        <h2 class="lead lead-sm reveal" data-delay="2">闭环增长飞轮</h2>
+        <div class="loop">
+          <div class="loop-ring" aria-hidden="true"></div>
+          <div class="loop-step" style="--i:0">
+            <span class="loop-idx">01</span>
+            <span class="loop-cn">策划</span>
+            <span class="loop-en">PLAN</span>
+          </div>
+          <div class="loop-step" style="--i:1">
+            <span class="loop-idx">02</span>
+            <span class="loop-cn">执行</span>
+            <span class="loop-en">EXECUTE</span>
+          </div>
+          <div class="loop-step" style="--i:2">
+            <span class="loop-idx">03</span>
+            <span class="loop-cn">复盘</span>
+            <span class="loop-en">REVIEW</span>
+          </div>
+          <div class="loop-step" style="--i:3">
+            <span class="loop-idx">04</span>
+            <span class="loop-cn">创新</span>
+            <span class="loop-en">INNOVATE</span>
+          </div>
+          <div class="loop-core" aria-hidden="true">
+            <span>GROWTH<br/>LOOP</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Slide 5 — Closing -->
+    <section class="slide" data-slide="5">
+      <div class="slide-inner cover">
+        <p class="eyebrow reveal" data-delay="1">THE GOAL · 代表作</p>
+        <h2 class="closing reveal" data-delay="2">把 <span class="grad">TrafficTalking</span> 及快闪<br/>打造成一个<span class="grad">自己的代表作</span></h2>
+        <div class="title-rule reveal" data-delay="3"></div>
+        <p class="cover-sub reveal" data-delay="4">Make it our signature masterpiece.</p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Navigation -->
+  <nav class="nav" aria-label="幻灯片导航">
+    <button class="nav-btn" id="prev" aria-label="上一页">
+      <svg viewBox="0 0 24 24"><path d="M15 5 L8 12 L15 19" /></svg>
+    </button>
+    <div class="dots" id="dots" role="tablist"></div>
+    <button class="nav-btn" id="next" aria-label="下一页">
+      <svg viewBox="0 0 24 24"><path d="M9 5 L16 12 L9 19" /></svg>
+    </button>
+  </nav>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
